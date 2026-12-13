@@ -331,3 +331,9 @@ ASALocalRun/
 # Custom
 SDK Assemblies/
 IPPDotNetDevKitCSV3/Code/.vs/config/applicationhost.config
+
+# Keep the built SDK packages checked in (bin/obj stay ignored)
+!IPPDotNetDevKitCSV3/Code/artifacts/
+IPPDotNetDevKitCSV3/Code/artifacts/*
+!IPPDotNetDevKitCSV3/Code/artifacts/nupkg/
+!IPPDotNetDevKitCSV3/Code/artifacts/nupkg/*.nupkg
